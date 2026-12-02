@@ -5,7 +5,8 @@ description: Make or change HubNV forms and their questions, set up a storefront
 
 # HubNV drafts
 
-Find the business first: `companies__list`.
+Find the business first: `companies__list`, then `company__tools`. Use only the tools in its `canUse`; for one in
+`cannotUse`, tell the person its reason.
 
 **Forms**
 1. New form: `forms__create` with the title and its questions. Pass `siteId` to use that website's look.

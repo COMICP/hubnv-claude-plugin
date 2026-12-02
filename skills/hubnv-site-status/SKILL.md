@@ -7,7 +7,8 @@ description: Check how a HubNV business is doing - websites live or not, domains
 
 1. Call `companies__list`. Use the business the person named; if they named none and there is more than one, ask which.
    Skip any whose `access` is not `available` and say why in one line (`staff_only`: HubNV staff only;
-   `not_available`: not open to Claude yet).
+   `plan_inactive`: the plan has lapsed; `not_available`: not open to Claude yet). Then `company__tools`, and use only
+   the tools in its `canUse`.
 2. Call `company__status` with its `company_id`. It covers sites, forms, storefront, requests and campaigns in one call.
 3. Only if something needs a closer look:
    - a site not published, or a domain or SSL status that isn't active: `sites__status` with `siteId`

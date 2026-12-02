@@ -5,7 +5,7 @@ description: Read a HubNV business's form responses (leads) - who got in touch, 
 
 # HubNV leads
 
-1. `companies__list`, then `forms__list` for the business.
+1. `companies__list`, then `company__tools` (use only the tools in its `canUse`), then `forms__list` for the business.
 2. `forms__responses` with `formId`; newest first. Page on with `before` (the previous page's `nextBefore`) only if the
    person wants older ones.
 3. Summarise: how many in the period asked about, and for each the name and contact details, what they asked, and the

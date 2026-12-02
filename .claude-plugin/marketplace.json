@@ -5,7 +5,7 @@
     {
       "name": "hubnv",
       "source": "./",
-      "description": "Run your HubNV businesses from Claude: status checks, leads, website edits, social posts and drafts with previews."
+      "description": "Run your HubNV businesses from Claude: status checks, leads, website edits, social and blog posts, and drafts with previews."
     }
   ]
 }

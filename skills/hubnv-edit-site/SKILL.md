@@ -5,7 +5,7 @@ description: Edit a HubNV website - text, buttons, sections, page titles and sea
 
 # Editing a HubNV website
 
-1. Find the site: `companies__list`, `sites__list`.
+1. Find the site: `companies__list`, `company__tools` (use only the tools in its `canUse`), `sites__list`.
 2. Read before writing: `sites__read` for the pages, then `sites__page` for the page you will change. Use the ids it
    returns.
 3. Make the smallest edit that does the job:
