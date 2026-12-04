@@ -1,11 +1,12 @@
 {
   "name": "hubnv",
   "description": "Run your HubNV businesses from Claude: status checks, leads, performance summaries, website edits, social posts, blog posts, forms, storefronts, Ad Materials and NV Campaigns as drafts with previews, publishing when you say so, and handing ad work to NV for your approval.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": {
     "name": "HubNV"
   },
   "homepage": "https://hubnv.com/documentation/account/connected-apps",
+  "privacyPolicyUrl": "https://hubnv.com/privacy",
   "license": "MIT",
   "repository": "https://github.com/COMICP/hubnv-claude-plugin"
 }
