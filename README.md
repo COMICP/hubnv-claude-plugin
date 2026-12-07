@@ -18,6 +18,30 @@ anything, and it cannot delete your websites, forms, listings, posts or campaign
 on ads or change your team. Disconnect any time in
 HubNV under Settings → Connected apps.
 
+## What the HubNV server's tools can do
+
+The plugin uses one server, HubNV's own (`https://mcp.hubnv.com/mcp`). Most of its tools read or save drafts. These
+ones change something live, and each runs only when called with confirmation, after you agree:
+
+- **Publish:** publish a website, a form, a storefront listing or a blog post; schedule a Facebook or Instagram post,
+  which then goes out at its time; edit a listing that is already live; finish storefront setup.
+- **Take down:** take a website offline, or unpublish a storefront listing.
+- **Change live settings:** update the business's saved details (contact, address, hours, links), change a form's
+  settings, change a storefront category, and connect a domain to a website.
+- **Send:** set a form's webhooks, which sends each new form response to the web addresses you give. Two tools send a
+  message inside HubNV without confirmation: handing a request to NV, HubNV's assistant, and reporting a problem to
+  HubNV support.
+
+What the tools cannot do:
+
+- **Pay:** no tool spends money or buys anything. Ad spend and paid work go to NV as a request, and nothing is charged
+  until you approve NV's quote in HubNV.
+- **Delete:** no tool deletes a website, page, form, listing, post, campaign or file. Draft edits can remove a block or
+  field from a draft, and nothing changes live until it is published.
+- **Change access:** no tool changes your team, roles, plan or billing.
+
+Which tools you can use depends on your role and the business's plan.
+
 ## Skills
 
 - **hubnv-site-status**: a status check for one business.
