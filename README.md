@@ -20,7 +20,8 @@ HubNV under Settings → Connected apps.
 
 ## What the HubNV server's tools can do
 
-The plugin uses one server, HubNV's own (`https://mcp.hubnv.com/mcp`). Most of its tools read or save drafts. These
+The plugin uses one server, HubNV's own (`https://mcp.hubnv.com/mcp`). Most of its tools read or save drafts. The
+forms tools return each form's id and public id, and a form goes on a website page by its form id. These
 ones change something live, and each runs only when called with confirmation, after you agree:
 
 - **Publish:** publish a website, a form, a storefront listing or a blog post; schedule a Facebook or Instagram post,
