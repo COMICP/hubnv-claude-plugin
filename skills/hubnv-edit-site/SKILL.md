@@ -12,6 +12,7 @@ description: Edit a HubNV website - text, buttons, sections, page titles and sea
    - one field: `sites__set_field` (dotted path, e.g. `items.1.answer`)
    - a whole block: `sites__update_block`
    - a new block or section: `sites__insert_block`, `sites__insert_section`
+   - a form on a page: a block with `blockType: nvform` and `content: {formId}`, the form's id from `forms__list`
    - a page's title, address or search text: `sites__update_page_meta`
    - the header or footer: read it with `sites__header_footer` (with the draftId once there is one), then
      `sites__update_chrome_element`, `sites__insert_chrome_element` or `sites__update_band`
