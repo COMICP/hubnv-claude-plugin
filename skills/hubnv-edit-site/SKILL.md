@@ -22,4 +22,7 @@ description: Edit a HubNV website - text, buttons, sections, page titles and sea
 5. Publish only when the person says to: `sites__publish` with `confirm: true`. If it returns warnings, show them and
    ask; pass `acceptWarnings: true` only if they agree.
 
+If an edit is refused as hard to read, it lists colours that read on that background: use one. Only if the person
+wants the colour anyway, ask them, then repeat the edit with `acceptHardToRead: true`.
+
 If an edit says the site changed since it was read, read it again and redo the change. Never guess ids.
