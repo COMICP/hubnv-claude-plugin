@@ -2,7 +2,7 @@
 
 Run your HubNV businesses from Claude. Ask for a status check across your websites, forms, storefront, requests and
 NV Campaigns; read your latest leads, how your posts performed and a performance summary from HubNV's own figures; edit
-a website, header and footer included (changes land in a "Claude changes" draft you review); draft Facebook and
+a website, header and footer included (changes land in a draft of their own for you to review); draft Facebook and
 Instagram posts, full blog posts, forms, a storefront and its listings, Ad Materials and NV Campaigns; see a preview of
 each before you decide; connect your own domain; and schedule or publish when you say so. Anything that needs ad results or spending
 goes to NV, HubNV's assistant, as a request you review and approve in HubNV.
@@ -22,7 +22,7 @@ HubNV under Settings → Connected apps.
 
 The plugin uses one server, HubNV's own (`https://mcp.hubnv.com/mcp`). Most of its tools read or save drafts. The
 forms tools return each form's id and public id, and a form goes on a website page by its form id. A website edit
-that would make text hard to read on its background is refused with colours that read, unless you say to keep it. These
+that would make text hard to read on its background is refused with colors that read, unless you say to keep it. These
 ones change something live, and each runs only when called with confirmation, after you agree:
 
 - **Publish:** publish a website, a form, a storefront listing or a blog post; schedule a Facebook or Instagram post,
