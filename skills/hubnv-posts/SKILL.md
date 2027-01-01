@@ -1,6 +1,6 @@
 ---
 name: hubnv-posts
-description: Draft, preview and schedule a HubNV business's Facebook and Instagram posts. Use when the person asks to write, plan or schedule social posts, including on a recurring task.
+description: Draft, preview and schedule a HubNV business's Facebook, Instagram and Google Business Profile posts. Use when the person asks to write, plan or schedule social posts, including on a recurring task.
 ---
 
 # HubNV social posts
